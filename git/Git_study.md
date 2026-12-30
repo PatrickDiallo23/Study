@@ -876,6 +876,16 @@ git tag <tag_name> <commit_id>
 
 `git fetch`, however, does not change anything about your local state. It will not update your `main` branch or change anything about how your file system looks right now. To update the `main` branch, you will need to run `git merge`.
 
+## Git Worktree
+
+To separate long term work in progress branches from the usual work you can use `git worktree`. You can:
+
+- `git worktree add <directory> <branch>` to add a new worktree
+
+- `git worktree remove <directory>` to remove a worktree
+
+- `git worktree list` to list all available worktrees
+
 ## Git Merge Conflicts
 
 Git can handle most merges on its own with automatic merging features. A conflict arises when two separate branches have made edits to the same line in a file, or when a file has been deleted in one branch but edited in the other. Conflicts will most likely happen when working in a team environment. 
